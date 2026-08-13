@@ -1,0 +1,27 @@
+ONLINE VOTING SYSTEM
+====================
+
+Test 1: Voter Registration
+Enter Voter ID: 101
+Voter registered successfully!
+
+Test 2: Vote Submission
+Enter Voter ID: 101
+1. Candidate A
+2. Candidate B
+3. Candidate C
+Enter your choice: 2
+Vote submitted successfully!
+
+Test 3: Voting Results
+Candidate A : 0 votes
+Candidate B : 1 votes
+Candidate C : 0 votes
+Winner: Candidate B
+
+Test 4: Duplicate Vote Prevention
+Enter Voter ID: 101
+You have already voted!
+
+Test Result:
+All major functions of the Online Voting System worked successfully.
